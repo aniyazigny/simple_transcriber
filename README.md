@@ -101,7 +101,3 @@ python transcribe_whisper.py test.wav --model small
 ```
 
 ---
-
-## ❓ Sorun yaşarsan
-
-CUDA, ffmpeg, Whisper veya Python ortamıyla ilgili bir hata alırsan komutu ve hata çıktısını gönder — hızlıca çözeriz.
